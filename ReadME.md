@@ -1,4 +1,4 @@
-# BigQuery Partitioning and Clustering Notes
+# BigQuery Partitioning and Clustering
 
 This project is a practical hands-on exercise in BigQuery focused on working with large datasets efficiently. The SQL queries in this folder were run in BigQuery and were part of a workflow-based learning process from Module Two, which can be referenced here: [Module 2 workflow Orchestration Repo](https://github.com/Edwin574/docker-sql-for-data-engineering/tree/wokflow_orchestration)
 
